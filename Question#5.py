@@ -13,5 +13,8 @@ def find_common(list1,list2):
 
 result=find_common(list_a,list_b)
 
-print(result)
+print('\n-------------------------------------------------------')
 
+print("List A: ",list_a)
+print("List B: ",list_b)
+print("Name Which are common in both lists are ",result)
